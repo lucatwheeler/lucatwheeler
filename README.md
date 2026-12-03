@@ -24,7 +24,7 @@ Commercial product source is private. The overviews explain the products, my rol
 
 ## Publications
 
-Graduate research in the Stanford NeuroAI Lab, Dan Yamins Group:
+Research in the Stanford NeuroAI Lab, Dan Yamins Group:
 
 - **[Physical Object Understanding with a Physically Controllable World Model](https://arxiv.org/abs/2606.00439)** — co-author, **CVPR 2026 Highlight**, recognition for a select group of accepted papers.
 - **[Discovering and Using Spelke Segments](https://neuroailab.github.io/spelke_net/)** — co-author, 2025 preprint. [Research code](https://github.com/neuroailab/SpelkeNet).
