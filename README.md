@@ -17,7 +17,6 @@ Commercial product source is private. The overviews explain the products, my rol
 
 ## Selected research & code
 
-- **[Learning When to Verify](https://github.com/lucatwheeler/cs224r-project)** — with Jack Lofwall: reinforcement-learning control over a frozen coding LLM, exploring when testing and verification are worth their cost. Paper, code, evaluation and limitations.
 - **[WritersMark](https://github.com/lucatwheeler/writersmark)** — a Stanford CS 109 silver-medalist project studying source-show attribution of generated dialogue. A clean Bayesian baseline, synthetic examples and the original report.
 - **[MAGma](https://github.com/lucatwheeler/magma-terrain)** — with Joshua Martinez: masked-autoencoder research exploring terrain-image generation from satellite imagery. Report and poster.
 - **[Murmur](https://github.com/lucatwheeler/murmur)** — a personal, on-device macOS dictation tool built in Swift. Speech recognition, vocabulary repair and conservative rewriting safeguards.
